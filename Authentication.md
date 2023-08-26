@@ -37,13 +37,15 @@ passwordChange | (old:String, new:String)
 
 
 <h3>MockUp</h3>
+
 <p>LoginAllView</p>
-![로그인](https://github.com/QuaRang1225/IMad_Project/assets/31721255/fa96e1f2-4c81-4401-b4be-c111d7a736fa)
+![로그인](https://github.com/QuaRang1225/IMad_Project/assets/31721255/18913a2c-6454-4db5-9e0a-9493f79a60e6)
 
 <p>RegisterView</p>
 ![회원가입](https://github.com/QuaRang1225/IMad_Project/assets/31721255/89eb690a-6bc9-484c-a0f8-45faeb7fb3ca)
 
 <p>AuthWebView(naver,kakao,google,apple)</p>
+
 ![구글로그인](https://github.com/QuaRang1225/IMad_Project/assets/31721255/810e4523-9017-4e1a-ba64-890dc19921d0)
 
 
