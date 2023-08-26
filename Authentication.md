@@ -46,6 +46,6 @@ passwordChange | (old:String, new:String)
 
 <p>AuthWebView(naver,kakao,google,apple)</p>
 
-![구글로그인](https://github.com/QuaRang1225/IMad_Project/assets/31721255/810e4523-9017-4e1a-ba64-890dc19921d0)
+![구글로그인](https://github.com/QuaRang1225/IMad_Project/assets/31721255/810e4523-9017-4e1a-ba64-890dc19921d0){: width="100%" height="400%"}
 
 
