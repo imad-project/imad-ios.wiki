@@ -39,13 +39,15 @@ passwordChange | (old:String, new:String)
 <h3>MockUp</h3>
 
 <p>LoginAllView</p>
-![로그인](https://github.com/QuaRang1225/IMad_Project/assets/31721255/18913a2c-6454-4db5-9e0a-9493f79a60e6)
-
+<img src="https://github.com/QuaRang1225/IMad_Project/assets/31721255/18913a2c-6454-4db5-9e0a-9493f79a60e6  width="200" height="400"/>
 <p>RegisterView</p>
-![회원가입](https://github.com/QuaRang1225/IMad_Project/assets/31721255/89eb690a-6bc9-484c-a0f8-45faeb7fb3ca)
-
+<img src="https://github.com/QuaRang1225/IMad_Project/assets/31721255/89eb690a-6bc9-484c-a0f8-45faeb7fb3ca.png  width="200" height="400"/>
 <p>AuthWebView(naver,kakao,google,apple)</p>
+<img src="https://github.com/QuaRang1225/IMad_Project/assets/31721255/810e4523-9017-4e1a-ba64-890dc19921d0.png  width="200" height="400"/>
+<img src="https://github.com/QuaRang1225/IMad_Project/assets/31721255/e0fa67ea-5aa9-4ab9-ae7a-c1042abf589b.png  width="200" height="400"/>
+<img src="https://github.com/QuaRang1225/IMad_Project/assets/31721255/f947c4ac-2c25-478b-8904-bf5adf4cc3bc.png  width="200" height="400"/>
+<img src="https://github.com/QuaRang1225/IMad_Project/assets/31721255/bf2c2750-937e-4317-ad4d-974a565db045.png  width="200" height="400"/>
 
-![구글로그인](https://github.com/QuaRang1225/IMad_Project/assets/31721255/810e4523-9017-4e1a-ba64-890dc19921d0){: width="100%" height="400%"}
+
 
 
