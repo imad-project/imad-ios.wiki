@@ -1,1 +1,1 @@
-- [파워링크](https://www.youtube.com/watch?v=GZ-hQWMjT0s)
+- [Auth](https://github.com/imad-project/imad-ios.wiki.git)
