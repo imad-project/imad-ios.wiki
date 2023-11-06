@@ -1,1 +1,1 @@
-- [Auth](https://github.com/imad-project/imad-ios.wiki.git)
+- [Auth](https://github.com/imad-project/imad-ios/wiki/Auth)
