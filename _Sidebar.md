@@ -1,1 +1,1 @@
-d
+- [파워링크](https://www.youtube.com/watch?v=GZ-hQWMjT0s)
