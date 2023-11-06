@@ -1,4 +1,4 @@
-## Auth<h2></h2>
+## Auth
 
 <h3>Model</h3>
 
