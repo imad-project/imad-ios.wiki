@@ -1,1 +1,0 @@
-- [Auth](https://github.com/imad-project/imad-ios/wiki/Auth)
